@@ -1,0 +1,26 @@
+/* Nova estilização para o botão de voltar limpo */
+.btn-back-clean {
+  background: none; /* Remove o fundo */
+  border: none; /* Remove a borda padrão */
+  color: #a78bfa; /* Cor roxa/violeta para combinar com o tema */
+  font-size: 1.2rem; /* Tamanho do ícone */
+  cursor: pointer;
+  position: absolute; /* Posiciona absolutamente dentro do container */
+  top: 20px; /* Distância do topo do container */
+  left: 20px; /* Distância da esquerda do container */
+  padding: 5px;
+  transition: color 0.2s ease, transform 0.2s ease; /* Transição suave */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-back-clean:hover {
+  color: #d946ef; /* Muda para rosa no hover */
+  transform: scale(1.1); /* Dá um pequeno zoom no hover */
+}
+
+/* Certifique-se de que o contêiner do perfil tenha position: relative */
+.perfil-container {
+  position: relative;
+}
