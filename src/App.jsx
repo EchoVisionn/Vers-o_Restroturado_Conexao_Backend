@@ -10,6 +10,7 @@ import Perfil from '/src/pages/perfil/perfil';
 import Arena from '/src/pages/arena/arena';
 import Galeria from './pages/galeria/galeria';
 
+
 const Echo = () => <div style={{ padding: '120px 10%', textAlign: 'center' }}><h2>Tela ECO IA (Aguardando migração...)</h2></div>;
 const Sobre = () => <div style={{ padding: '120px 10%', textAlign: 'center' }}><h2>Tela Sobre (Aguardando migração...)</h2></div>;
 
